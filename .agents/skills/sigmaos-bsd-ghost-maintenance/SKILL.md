@@ -1,6 +1,6 @@
 ---
 name: sigmaos-bsd-ghost-maintenance
-description: Maintain SigmaOS-bsd-ghost (system): SigmaOS BSD Ghost - Privacy-preserving BSD with secure memory zeroization
+description: "Maintain SigmaOS-bsd-ghost (system): SigmaOS BSD Ghost - Privacy-preserving BSD with secure memory zeroization"
 ---
 
 # SigmaOS-bsd-ghost Maintenance & Parity Skill
