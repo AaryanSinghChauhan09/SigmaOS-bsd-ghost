@@ -4,7 +4,7 @@ SigmaOS BSD Ghost - Privacy-preserving BSD with secure memory zeroization
 
 ## Overview
 
-`SigmaOS-bsd-ghost` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-bsd-ghost` — SigmaOS BSD Ghost - Privacy-preserving BSD with secure memory zeroization. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
