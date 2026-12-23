@@ -1,9 +1,9 @@
 # SigmaOS-bsd-ghost
 
 - **Description:** SigmaOS BSD Ghost - Privacy-preserving BSD with secure memory zeroization
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~307 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-bsd-ghost`
 
 ## Quick start
