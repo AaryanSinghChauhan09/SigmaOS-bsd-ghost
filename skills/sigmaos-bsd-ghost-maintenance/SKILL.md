@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-bsd-ghost` code, tests, manifests, or
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 4 |
-| **Provides** | None declared |
+| **Provides** | "sigmaos-bsd-ghost" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
