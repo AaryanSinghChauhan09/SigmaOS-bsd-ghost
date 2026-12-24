@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-bsd-ghost"
-description = "SigmaOS BSD Ghost - Privacy-preserving BSD with secure memory zeroization"
+description = "BSD Ghost - Privacy-preserving BSD with secure memory zeroization"
 language = "rust"
 license = "GPL-3.0-or-later"
 version = "0.1.0"

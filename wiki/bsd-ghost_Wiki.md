@@ -1,6 +1,6 @@
 # SigmaOS-bsd-ghost Component Wiki
 
-SigmaOS BSD Ghost - Privacy-preserving BSD with secure memory zeroization
+BSD Ghost - Privacy-preserving BSD with secure memory zeroization
 
 ## Component contract
 

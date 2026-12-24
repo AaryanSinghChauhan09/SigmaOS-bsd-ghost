@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-bsd-ghost` code, tests, manifests, or
 |-------|-------|
 | **Name** | `SigmaOS-bsd-ghost` |
 | **Kebab** | `bsd-ghost` |
-| **Description** | SigmaOS BSD Ghost - Privacy-preserving BSD with secure memory zeroization |
+| **Description** | BSD Ghost - Privacy-preserving BSD with secure memory zeroization |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

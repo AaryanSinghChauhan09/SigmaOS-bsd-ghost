@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-bsd-ghost
-- **Description:** SigmaOS BSD Ghost - Privacy-preserving BSD with secure memory zeroization
+- **Description:** BSD Ghost - Privacy-preserving BSD with secure memory zeroization
 - **Implementation:** Rust — 2 source file(s), ~307 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1

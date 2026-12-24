@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS BSD Ghost - Privacy-preserving BSD with secure memory zeroization
+- **Description:** BSD Ghost - Privacy-preserving BSD with secure memory zeroization
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-bsd-ghost` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
